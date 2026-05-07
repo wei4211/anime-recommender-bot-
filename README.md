@@ -67,7 +67,7 @@
 ├── 訊息處理（Flask + LINE Bot SDK）
 ├── 動漫推薦（CSV 資料 + 隨機抽取）
 ├── 季度新番（MyAnimeList 爬蟲）
-├── 播放排行榜（GitHub CSV + 排序）
+├── 播放排行榜（CSV 資料 + 排序）
 ├── 影像辨識（Google Cloud Vision API + SQLite）
 └── ACG 展覽（BeautifulSoup 多站爬蟲）
 ```
