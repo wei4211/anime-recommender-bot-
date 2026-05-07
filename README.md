@@ -107,8 +107,6 @@
    https://<your-render-app>.onrender.com/callback
    ```
 
-> 本地測試可使用 [ngrok](https://ngrok.com/) 將 localhost 暴露為公開網址。
-
 ---
 
 ## 📁 專案結構
