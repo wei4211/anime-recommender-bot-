@@ -1,4 +1,6 @@
-# 動漫聚集地 アニメが集まる場所
+# anime-recommender-bot
+ 
+## 動漫聚集地 アニメが集まる場所
 
 > 整合 ACG（動畫、漫畫、遊戲）資訊的 LINE 聊天機器人，提供一站式動漫服務。
 
@@ -10,7 +12,13 @@
 
 ## 🎬 Demo 影片
 
+<div align="center">
+   
 [![動漫聚集地 Demo](https://img.youtube.com/vi/r_N9pAczRrw/0.jpg)](https://youtu.be/r_N9pAczRrw?si=1DT1U0rqTjOeu4_e)
+ 
+> 點擊上方圖片觀看實際操作影片：[YouTube 連結](https://youtu.be/r_N9pAczRrw?si=1DT1U0rqTjOeu4_e)
+ 
+</div>
 
 ---
 
