@@ -22,6 +22,12 @@
 
 ---
 
+## 📎 附件
+
+- [📊 動漫聚集地 期末企劃簡報](https://drive.google.com/file/d/1CuUDSE1lLXe2Jf86Ntz8nKAVqQ8oA3Q1/view?usp=sharing)
+
+---
+
 ## 📖 專案簡介
 
 **動漫聚集地** 是一個以 LINE Bot 為介面的動漫推薦與資訊整合平台。整合多個 ACG 相關網站的功能與資訊，並開發圖片辨識角色的特色功能，讓使用者無需在多個網站間切換，即可獲得完整的動漫體驗。
